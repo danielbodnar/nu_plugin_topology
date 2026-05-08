@@ -37,7 +37,7 @@ nu-protocol = { version = "0.110.0", features = ["plugin"], optional = true }
 clap = { version = "4.5", features = ["derive"], optional = true }
 
 # MCP server (optional — only for topology --mcp)
-rmcp = { version = "0.16", features = [
+rmcp = { version = "1.4", features = [
   "server",
   "transport-io",
   "macros",
